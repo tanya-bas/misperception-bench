@@ -1,0 +1,7 @@
+2026-11-25T14:13:29 chain start models=qwen3.5-9b gpt-oss-20b qwen3.8-27b n=5 distributions=off
+2026-11-25T14:13:29 start track=v2-numeric model=qwen3.5-9b -> results/v2/results_v2-numeric_qwen3.5-9b.jsonl
+2026-11-25T14:49:55 end   track=v2-numeric model=qwen3.5-9b exit=0 rows=19160 seconds=2186
+2026-11-25T14:49:55 start track=v2-categorical model=qwen3.5-9b -> results/v2/results_v2-categorical_qwen3.5-9b.jsonl
+2026-11-25T15:09:09 end   track=v2-categorical model=qwen3.5-9b exit=0 rows=9580 seconds=1154
+2026-11-25T15:09:09 start track=v2-numeric model=gpt-oss-20b -> results/v2/results_v2-numeric_gpt-oss-20b.jsonl
+2026-11-26T10:30:00 chain stopped by user (battery); resume with scripts/run_v2_chain.sh
