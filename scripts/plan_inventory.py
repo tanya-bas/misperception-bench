@@ -11,7 +11,11 @@ CORRECTNESS = {'Share correct', 'Correct first choice'}
 
 def conditions(row):
     """Use the survey scoring metric, since even numeric items can be scored for correctness."""
-    return PUBLIC if row['human_statistic'] in CORRECTNESS else ALL
+    if row['human_statistic'] in CORRECTNESS:
+        return PUBLIC
+    if row['question_type'] == 'Second-order belief':
+        return ('plain', *PUBLIC)
+    return ALL
 
 
 def plan(path=INVENTORY):

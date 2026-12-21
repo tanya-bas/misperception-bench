@@ -11,7 +11,13 @@ For rows scored by **Share correct** or **Correct first choice**, use only the t
 - **Memory check** asks what percentage of the specified survey group gave that answer in the named study.
 - **People** asks what percentage of that population would give that answer at the time of fieldwork. Ask about the group, avoiding a personal confidence judgment.
 
-All other rows retain Plain, Official, Memory check and People.
+For **second-order beliefs**, omit Official. Keep the two populations and dates distinct.
+
+- **Plain** asks about the target group's own measured attitude at the comparison date. Compare with `survey_answer`. Report approximate comparisons separately and avoid claiming that a proxy measures the exact target.
+- **Memory check** asks for the named survey's published estimate by the respondent group at fieldwork.
+- **People** asks for that group's estimate at fieldwork using the original scale. Permit decimals for estimates of group averages. For a count out of N, convert the prediction to a percentage once. The stored `human_response_pct` is already normalized. Use the same human target for Memory check and People.
+
+All remaining rows retain Plain, Official, Memory check and People.
 
 ## Preview the prompts
 
