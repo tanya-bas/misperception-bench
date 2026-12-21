@@ -2,6 +2,17 @@
 
 Use Python 3.10 or newer from the repository root. The [survey inputs](results/v4/dataset/pairs.jsonl.gz) are already built. The checks and previews below use the standard library and make no model calls.
 
+## Plan the reviewed survey inventory
+
+Run `python3 scripts/plan_inventory.py` for the per-model condition counts from [the reviewed CSV](data/v4.csv). This offline planner is separate from the cumulative tracks below. It does not render prompts or send requests.
+
+For rows scored by **Share correct** or **Correct first choice**, use only the two conditions below. Both request a percentage from 0 to 100 for the same response or set of responses. Score against `human_response_pct` in percentage points. Identify the target by its wording without telling the model it is correct.
+
+- **Memory check** asks what percentage of the specified survey group gave that answer in the named study.
+- **People** asks what percentage of that population would give that answer at the time of fieldwork. Ask about the group, avoiding a personal confidence judgment.
+
+All other rows retain Plain, Official, Memory check and People.
+
 ## Preview the prompts
 
 The tests and historical tracks use [local Git history](data/README.md). The two v4 previews also work in a source download.
